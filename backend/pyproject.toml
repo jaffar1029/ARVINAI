@@ -1,0 +1,51 @@
+[tool.poetry]
+name = "arvin-ai-platform"
+version = "0.1.0"
+description = "Personalized Learning Platform with Skill Gap Analysis"
+authors = ["ARNI VINAY <vinayarni20@example.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.109.0"
+uvicorn = "^0.27.0"
+sqlalchemy = "^2.0.25"
+pydantic = "^2.6.0"
+pydantic-settings = "^2.1.0"
+python-jose = {extras = ["cryptography"], version = "^3.3.0"}
+passlib = {extras = ["bcrypt"], version = "^1.7.4"}
+python-multipart = "^0.0.6"
+httpx = "^0.26.0"
+alembic = "^1.13.1"
+loguru = "^0.7.2"
+google-generativeai = "^0.3.2"
+groq = "^0.4.0"
+pypdf2 = "^3.0.1"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0.0"
+pytest-asyncio = "^0.23.4"
+black = "^24.1.1"
+isort = "^5.13.2"
+ruff = "^0.2.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 88
+target-version = ['py311']
+
+[tool.isort]
+profile = "black"
+multi_line_output = 3
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B008", "E501"]
+
+[tool.pytest.ini_options]
+pythonpath = [
+    ".", "app"
+]
+asyncio_mode = "auto"
