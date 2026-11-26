@@ -1,0 +1,157 @@
+{
+  "job_roles": [
+    {
+      "role_name": "AI Engineer",
+      "category": "Artificial Intelligence",
+      "description": "Develops and deploys AI models and systems",
+      "required_skills": [
+        {"skill": "python", "importance": "Critical", "min_level": 80},
+        {"skill": "machine learning", "importance": "Critical", "min_level": 75},
+        {"skill": "deep learning", "importance": "Critical", "min_level": 70},
+        {"skill": "tensorflow", "importance": "Important", "min_level": 65},
+        {"skill": "pytorch", "importance": "Important", "min_level": 65},
+        {"skill": "llm", "importance": "Important", "min_level": 60},
+        {"skill": "langchain", "importance": "Nice-to-have", "min_level": 50}
+      ],
+      "average_salary": "$120,000 - $180,000",
+      "job_growth": "Very High (23% annually)"
+    },
+    {
+      "role_name": "Full Stack Developer",
+      "category": "Software Engineering",
+      "description": "Develops both frontend and backend of web applications",
+      "required_skills": [
+        {"skill": "javascript", "importance": "Critical", "min_level": 80},
+        {"skill": "react", "importance": "Critical", "min_level": 75},
+        {"skill": "node.js", "importance": "Critical", "min_level": 70},
+        {"skill": "sql", "importance": "Important", "min_level": 65},
+        {"skill": "rest api", "importance": "Important", "min_level": 70},
+        {"skill": "git", "importance": "Important", "min_level": 60},
+        {"skill": "docker", "importance": "Nice-to-have", "min_level": 50}
+      ],
+      "average_salary": "$90,000 - $140,000",
+      "job_growth": "High (15% annually)"
+    },
+    {
+      "role_name": "Data Scientist",
+      "category": "Data Science",
+      "description": "Analyzes complex data to drive business decisions",
+      "required_skills": [
+        {"skill": "python", "importance": "Critical", "min_level": 80},
+        {"skill": "statistics", "importance": "Critical", "min_level": 75},
+        {"skill": "machine learning", "importance": "Critical", "min_level": 70},
+        {"skill": "pandas", "importance": "Critical", "min_level": 75},
+        {"skill": "sql", "importance": "Important", "min_level": 70},
+        {"skill": "data analysis", "importance": "Critical", "min_level": 75},
+        {"skill": "scikit-learn", "importance": "Important", "min_level": 65}
+      ],
+      "average_salary": "$100,000 - $160,000",
+      "job_growth": "Very High (20% annually)"
+    },
+    {
+      "role_name": "DevOps Engineer",
+      "category": "Infrastructure",
+      "description": "Manages CI/CD pipelines and cloud infrastructure",
+      "required_skills": [
+        {"skill": "linux", "importance": "Critical", "min_level": 80},
+        {"skill": "docker", "importance": "Critical", "min_level": 75},
+        {"skill": "kubernetes", "importance": "Critical", "min_level": 70},
+        {"skill": "aws", "importance": "Important", "min_level": 70},
+        {"skill": "ci/cd", "importance": "Critical", "min_level": 75},
+        {"skill": "terraform", "importance": "Important", "min_level": 60},
+        {"skill": "python", "importance": "Important", "min_level": 60}
+      ],
+      "average_salary": "$110,000 - $160,000",
+      "job_growth": "Very High (22% annually)"
+    },
+    {
+      "role_name": "Frontend Developer",
+      "category": "Software Engineering",
+      "description": "Creates user interfaces and client-side applications",
+      "required_skills": [
+        {"skill": "javascript", "importance": "Critical", "min_level": 85},
+        {"skill": "react", "importance": "Critical", "min_level": 80},
+        {"skill": "html", "importance": "Critical", "min_level": 80},
+        {"skill": "css", "importance": "Critical", "min_level": 75},
+        {"skill": "typescript", "importance": "Important", "min_level": 70},
+        {"skill": "tailwind", "importance": "Nice-to-have", "min_level": 60}
+      ],
+      "average_salary": "$80,000 - $130,000",
+      "job_growth": "High (13% annually)"
+    },
+    {
+      "role_name": "Backend Developer",
+      "category": "Software Engineering",
+      "description": "Develops server-side logic and APIs",
+      "required_skills": [
+        {"skill": "python", "importance": "Critical", "min_level": 80},
+        {"skill": "fastapi", "importance": "Important", "min_level": 70},
+        {"skill": "django", "importance": "Important", "min_level": 70},
+        {"skill": "postgresql", "importance": "Important", "min_level": 70},
+        {"skill": "rest api", "importance": "Critical", "min_level": 75},
+        {"skill": "redis", "importance": "Nice-to-have", "min_level": 60}
+      ],
+      "average_salary": "$90,000 - $145,000",
+      "job_growth": "High (14% annually)"
+    },
+    {
+      "role_name": "Machine Learning Engineer",
+      "category": "Artificial Intelligence",
+      "description": "Builds and deploys ML models at scale",
+      "required_skills": [
+        {"skill": "python", "importance": "Critical", "min_level": 85},
+        {"skill": "machine learning", "importance": "Critical", "min_level": 80},
+        {"skill": "tensorflow", "importance": "Critical", "min_level": 75},
+        {"skill": "pytorch", "importance": "Critical", "min_level": 75},
+        {"skill": "deep learning", "importance": "Important", "min_level": 70},
+        {"skill": "mlops", "importance": "Important", "min_level": 65}
+      ],
+      "average_salary": "$115,000 - $175,000",
+      "job_growth": "Very High (21% annually)"
+    },
+    {
+      "role_name": "Mobile Developer",
+      "category": "Software Engineering",
+      "description": "Develops mobile applications for iOS and Android",
+      "required_skills": [
+        {"skill": "react native", "importance": "Critical", "min_level": 75},
+        {"skill": "javascript", "importance": "Critical", "min_level": 75},
+        {"skill": "ios development", "importance": "Important", "min_level": 70},
+        {"skill": "android development", "importance": "Important", "min_level": 70},
+        {"skill": "flutter", "importance": "Nice-to-have", "min_level": 60}
+      ],
+      "average_salary": "$95,000 - $150,000",
+      "job_growth": "High (17% annually)"
+    },
+    {
+      "role_name": "Cloud Architect",
+      "category": "Infrastructure",
+      "description": "Designs cloud infrastructure solutions",
+      "required_skills": [
+        {"skill": "aws", "importance": "Critical", "min_level": 85},
+        {"skill": "azure", "importance": "Important", "min_level": 70},
+        {"skill": "gcp", "importance": "Nice-to-have", "min_level": 60},
+        {"skill": "kubernetes", "importance": "Critical", "min_level": 75},
+        {"skill": "terraform", "importance": "Important", "min_level": 70},
+        {"skill": "networking", "importance": "Important", "min_level": 70}
+      ],
+      "average_salary": "$130,000 - $190,000",
+      "job_growth": "Very High (25% annually)"
+    },
+    {
+      "role_name": "Data Engineer",
+      "category": "Data Engineering",
+      "description": "Builds data pipelines and infrastructure",
+      "required_skills": [
+        {"skill": "python", "importance": "Critical", "min_level": 80},
+        {"skill": "sql", "importance": "Critical", "min_level": 85},
+        {"skill": "apache spark", "importance": "Important", "min_level": 70},
+        {"skill": "airflow", "importance": "Important", "min_level": 65},
+        {"skill": "kafka", "importance": "Nice-to-have", "min_level": 60},
+        {"skill": "aws", "importance": "Important", "min_level": 65}
+      ],
+      "average_salary": "$105,000 - $165,000",
+      "job_growth": "Very High (22% annually)"
+    }
+  ]
+}

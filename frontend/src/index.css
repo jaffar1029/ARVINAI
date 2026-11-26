@@ -1,0 +1,174 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&family=Poppins:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Light Mode - Crisp, Clean, High Contrast */
+    --background: 210 40% 98%; /* Very light blue-gray */
+    --foreground: 222.2 84% 4.9%; /* Deep slate */
+
+    --surface: 0 0% 100%; /* Pure white for cards */
+    --surface-foreground: 222.2 84% 4.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+
+    --primary: 243.4 75.4% 58.6%; /* Indigo 500 */
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 243.4 75.4% 58.6%;
+
+    --radius: 0.75rem;
+
+    /* Glass Variables - Light Mode */
+    --glass-bg: 0 0% 100% / 0.7; /* White with 70% opacity */
+    --glass-border: 214.3 31.8% 91.4% / 0.5;
+    --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+    --glass-text: 222.2 84% 4.9%;
+  }
+
+  .dark {
+    /* Dark Mode - Deep, Neon, Glowing */
+    --background: 222.2 84% 4.9%; /* Slate 950 */
+    --foreground: 210 40% 98%;
+
+    --surface: 217.2 32.6% 17.5%; /* Slate 800 */
+    --surface-foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 243.4 75.4% 58.6%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 243.4 75.4% 58.6%;
+
+    /* Glass Variables - Dark Mode */
+    --glass-bg: 222.2 84% 4.9% / 0.6; /* Dark with 60% opacity */
+    --glass-border: 0 0% 100% / 0.1;
+    --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.36);
+    --glass-text: 210 40% 98%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased selection:bg-primary/30 selection:text-primary;
+    /* Dynamic Background Pattern */
+    background-image: radial-gradient(
+        at 0% 0%,
+        hsl(var(--primary) / 0.15) 0px,
+        transparent 50%
+      ),
+      radial-gradient(
+        at 100% 0%,
+        hsl(var(--secondary) / 0.15) 0px,
+        transparent 50%
+      );
+    background-attachment: fixed;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display tracking-tight text-foreground;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply backdrop-blur-xl transition-all duration-300;
+    background-color: hsl(var(--glass-bg));
+    border: 1px solid hsl(var(--glass-border));
+    box-shadow: var(--glass-shadow);
+    color: hsl(var(--glass-text));
+  }
+
+  .glass-hover {
+    @apply hover:-translate-y-1 cursor-pointer;
+    &:hover {
+      background-color: hsl(var(--glass-bg) / 0.8);
+      border-color: hsl(var(--primary) / 0.3);
+      box-shadow: 0 12px 40px 0 rgba(99, 102, 241, 0.25);
+    }
+  }
+
+  .glass-panel {
+    @apply backdrop-blur-2xl shadow-xl;
+    background-color: hsl(var(--surface) / 0.6);
+    border: 1px solid hsl(var(--border));
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary via-secondary to-purple-500;
+  }
+
+  .btn-primary {
+    @apply relative overflow-hidden bg-primary text-primary-foreground px-6 py-3 rounded-xl font-semibold 
+           shadow-lg shadow-primary/20 hover:shadow-primary/40 hover:-translate-y-0.5 
+           active:translate-y-0 transition-all duration-300
+           before:absolute before:inset-0 before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent
+           before:translate-x-[-200%] hover:before:animate-shimmer;
+  }
+
+  .btn-glass {
+    @apply glass glass-hover px-6 py-3 rounded-xl font-medium;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-muted-foreground/30 rounded-full hover:bg-muted-foreground/50 transition-colors;
+}
